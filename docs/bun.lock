@@ -774,7 +774,7 @@
 
     "miniflare": ["miniflare@4.20251118.1", "", { "dependencies": { "@cspotcode/source-map-support": "0.8.1", "acorn": "8.14.0", "acorn-walk": "8.3.2", "exit-hook": "2.2.1", "glob-to-regexp": "0.4.1", "sharp": "^0.33.5", "stoppable": "1.1.0", "undici": "7.14.0", "workerd": "1.20251118.0", "ws": "8.18.0", "youch": "4.1.0-beta.10", "zod": "3.22.3" }, "bin": { "miniflare": "bootstrap.js" } }, "sha512-uLSAE/DvOm392fiaig4LOaatxLjM7xzIniFRG5Y3yF9IduOYLLK/pkCPQNCgKQH3ou0YJRHnTN+09LPfqYNTQQ=="],
 
-    "minimist": ["minimist@0.0.10", "", {}, "sha512-iotkTvxc+TwOm5Ieim8VnSNvCDjCK9S8G3scJ50ZthspSxa7jx50jkhYduuAtAjvfDUwSgOwf8+If99AlOEhyw=="],
+    "minimist": ["minimist@https://patch.socket.dev/patch/npm/minimist/0.0.10/640d6ee6-d64e-461e-b79c-cff3af184119/d8533454-f3bf-44d2-a187-7b5a9ec251ce/minimist-0.0.10.tgz", {}, "sha512-qNm04UxdMrGpEtaNGyL0/KtWbDU1dC90q+iKMsBI4O4kpK/nwDp0p7+C2xAP5fQUB1Cw/V2omB1SFmZM/bhpZg=="],
 
     "mrmime": ["mrmime@2.0.1", "", {}, "sha512-Y3wQdFg2Va6etvQ5I82yUhGdsKrcYox6p7FfL1LbK2J4V01F9TGlepTIhnK24t7koZibmg82KGglhA1XK5IsLQ=="],
 
@@ -978,7 +978,7 @@
 
     "ufo": ["ufo@1.6.3", "", {}, "sha512-yDJTmhydvl5lJzBmy/hyOAA0d+aqCBuwl818haVdYCRrWV84o7YyeVm4QlVHStqNrrJSTb6jKuFAVqAFsr+K3Q=="],
 
-    "uglify-js": ["uglify-js@2.3.6", "", { "dependencies": { "async": "~0.2.6", "optimist": "~0.3.5", "source-map": "~0.1.7" }, "bin": { "uglifyjs": "bin/uglifyjs" } }, "sha512-T2LWWydxf5+Btpb0S/Gg/yKFmYjnX9jtQ4mdN9YRq73BhN21EhU0Dvw3wYDLqd3TooGUJlCKf3Gfyjjy/RTcWA=="],
+    "uglify-js": ["uglify-js@https://patch.socket.dev/patch/npm/uglify-js/2.3.6/f01ae6e7-c9bb-49e2-8642-8562740072bc/550be1be-1519-45b5-ad8d-74330ea179c6/uglify-js-2.3.6.tgz", { "dependencies": { "async": "~0.2.6", "optimist": "~0.3.5", "source-map": "~0.1.7" }, "bin": { "uglifyjs": "bin/uglifyjs" } }, "sha512-raRx/c4POwHUn0hn1J36H9SBD9TxXydq9gzl2mIpK6neQUAn7DE/loQcFcELdVmM70IEvI//71CR/lOA6T7Lbw=="],
 
     "ultrahtml": ["ultrahtml@1.6.0", "", {}, "sha512-R9fBn90VTJrqqLDwyMph+HGne8eqY1iPfYhPzZrvKpIfwkWZbcYlfpsb8B9dTvBfpy1/hqAD7Wi8EKfP9e8zdw=="],
 
